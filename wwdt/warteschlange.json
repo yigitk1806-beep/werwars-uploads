@@ -1,5 +1,5 @@
 {
- "hinweis": "Warteschlange fuer die Cloud-Routine 'Buffer nachfuellen'. Reihenfolge = Prioritaet. Ein Eintrag wird nur eingeplant, wenn sein Video in Buffer noch nicht vorkommt. | 25.11.2026: 26.-29.11. reserviert fuer POV-Filme (Regeln 2, Rotes Licht 2, Bus, Holztransporter), manuell in Buffer; A/B ab 30.11. verschoben. | 26.11.2026: POV-Thriller 80-83 fuer TikTok je 21 Uhr am 26.-29.11. vorne eingereiht; YouTube laedt Claude direkt in Studio hoch (Buffer-YT-Tageslimit). | 02.12.2026: POV-Thriller 114-116 (Weihnachtsmarkt, Nachsitzen, Aufzug) – TikTok 3.-5.12. 21 Uhr, YouTube 8.-10.12. 18 Uhr. | 02.12.2026: max. 2 YouTube-Uploads/Tag – Du-entscheidest 7-11 + Kaffee auf 11.-16.12. verschoben; Feueralarm 4 (117) + ganzer Film (118) laedt Claude direkt in Studio hoch (3.12./7.12.); Feueralarm 2-4 TikTok 6.-8.12. 21 Uhr. | 02.12.2026: Fakten-Cartoon-Test 119 (Menschen-Wecker) – YT 10.12. 12:07 direkt, TikTok 10.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 120 (Laternenanzünder) – YT 11.12. 12:07 direkt, TikTok 11.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 121 (Eismann) – YT 12.12. 12:07 direkt, TikTok 12.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 122 (Kegeljunge) – YT 13.12. 12:07 direkt, TikTok 13.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 123 (LKW-Liftachse) – TikTok 14.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 124 (Flugzeugtür) – TikTok 15.12. 16 Uhr. | 02.12.2026: POV-Thriller 125 (Spieler 3) – TikTok 2026-12-09 21 Uhr. | 02.12.2026: Ton von 9 älteren Videos korrigiert (Übersteuerung/Lautheit); TikTok 87+88 auf 22:15 verschoben (keine Doppelbelegung 21 Uhr). | 02.12.2026: POV-Thriller 126 (Papa an der Tür) – TikTok 2026-12-10 21 Uhr.",
+ "hinweis": "Warteschlange fuer die Cloud-Routine 'Buffer nachfuellen'. Reihenfolge = Prioritaet. Ein Eintrag wird nur eingeplant, wenn sein Video in Buffer noch nicht vorkommt. | 25.11.2026: 26.-29.11. reserviert fuer POV-Filme (Regeln 2, Rotes Licht 2, Bus, Holztransporter), manuell in Buffer; A/B ab 30.11. verschoben. | 26.11.2026: POV-Thriller 80-83 fuer TikTok je 21 Uhr am 26.-29.11. vorne eingereiht; YouTube laedt Claude direkt in Studio hoch (Buffer-YT-Tageslimit). | 02.12.2026: POV-Thriller 114-116 (Weihnachtsmarkt, Nachsitzen, Aufzug) – TikTok 3.-5.12. 21 Uhr, YouTube 8.-10.12. 18 Uhr. | 02.12.2026: max. 2 YouTube-Uploads/Tag – Du-entscheidest 7-11 + Kaffee auf 11.-16.12. verschoben; Feueralarm 4 (117) + ganzer Film (118) laedt Claude direkt in Studio hoch (3.12./7.12.); Feueralarm 2-4 TikTok 6.-8.12. 21 Uhr. | 02.12.2026: Fakten-Cartoon-Test 119 (Menschen-Wecker) – YT 10.12. 12:07 direkt, TikTok 10.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 120 (Laternenanzünder) – YT 11.12. 12:07 direkt, TikTok 11.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 121 (Eismann) – YT 12.12. 12:07 direkt, TikTok 12.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 122 (Kegeljunge) – YT 13.12. 12:07 direkt, TikTok 13.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 123 (LKW-Liftachse) – TikTok 14.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 124 (Flugzeugtür) – TikTok 15.12. 16 Uhr. | 02.12.2026: POV-Thriller 125 (Spieler 3) – TikTok 2026-12-09 21 Uhr. | 02.12.2026: Ton von 9 älteren Videos korrigiert (Übersteuerung/Lautheit); TikTok 87+88 auf 22:15 verschoben (keine Doppelbelegung 21 Uhr). | 02.12.2026: POV-Thriller 126 (Papa an der Tür) – TikTok 2026-12-10 21 Uhr. | 02.12.2026: YouTube Du-entscheidest 7-11 + Kaffee auf 17.-22.12.; Spieler 3 (125) 11.12., Papa (126) 12.12., LKW (123) 13.12., Flugtür (124) 14.12. je ~18 Uhr direkt in Studio.",
  "basis_url": "https://raw.githubusercontent.com/yigitk1806-beep/werwars-uploads/main/wwdt/videos/",
  "eintraege": [
   {
@@ -145,7 +145,7 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2026-12-16T18:00:00+01:00",
+   "dueAt": "2026-12-22T18:00:00+01:00",
    "datei": "54-kaffee-gegen-energy-teil-20.mp4",
    "titel": "Kaffee gegen Energy: 3 Runden, 1 Punkt ☕ Teil 20 #shorts",
    "text": "Kaffee gegen Energy-Drink in drei Runden: Koffein, Zucker, Jugendliche. Endstand 1:0 für den Kaffee – aber nur schwarz. Team Kaffee oder Team Energy? Schreib es in die Kommentare.\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\nQuellen: BfR (Koffeingehalte, Jugendliche höchstens 3 mg pro kg Körpergewicht); Stiftung Warentest (rund 27 g Zucker pro 250 ml); WHO (höchstens 25 g freier Zucker pro Tag).\n\n#kaffee #energydrink #koffein #gegeneinander #fakten #shorts"
@@ -159,35 +159,35 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2026-12-11T18:00:00+01:00",
+   "dueAt": "2026-12-17T18:00:00+01:00",
    "datei": "60-du-entscheidest-7-ewig-25-oder-150.mp4",
    "titel": "Für immer 25 oder 150 Jahre leben? Du entscheidest! #shorts",
    "text": "A: für immer 25. B: 150 Jahre leben. Was nimmst du? Schreib A oder B in die Kommentare. Ich zähle eure Stimmen mit.\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#duentscheidest #aoderb #wuerdestdu #shorts"
   },
   {
    "kanal": "youtube",
-   "dueAt": "2026-12-12T18:00:00+01:00",
+   "dueAt": "2026-12-18T18:00:00+01:00",
    "datei": "61-du-entscheidest-8-arbeiten-oder-millionen.mp4",
    "titel": "Nie wieder arbeiten oder 100 Millionen Euro? Du entscheidest! #shorts",
    "text": "A: nie wieder arbeiten, aber nur genug zum Leben. B: 100 Millionen, aber du arbeitest weiter. Schreib A oder B in die Kommentare. Ich zähle eure Stimmen mit.\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#duentscheidest #aoderb #wuerdestdu #arbeit #millionen #shorts"
   },
   {
    "kanal": "youtube",
-   "dueAt": "2026-12-13T18:00:00+01:00",
+   "dueAt": "2026-12-19T18:00:00+01:00",
    "datei": "62-du-entscheidest-9-million-oder-identitaet.mp4",
    "titel": "1 Million Euro, aber du verlierst deine Identität? Du entscheidest! #shorts",
    "text": "A: die Million mit neuem Namen und neuem Leben. B: du bleibst du. Schreib A oder B in die Kommentare. Ich zähle eure Stimmen mit.\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#duentscheidest #aoderb #wuerdestdu #shorts"
   },
   {
    "kanal": "youtube",
-   "dueAt": "2026-12-14T18:00:00+01:00",
+   "dueAt": "2026-12-20T18:00:00+01:00",
    "datei": "63-du-entscheidest-10-geld-oder-helfen.mp4",
    "titel": "100.000 € für dich oder einem Fremden helfen? Du entscheidest! #shorts",
    "text": "A: das Geld für dich. B: einem Fremden helfen, der es dringend braucht. Schreib A oder B in die Kommentare. Ich zähle eure Stimmen mit.\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#duentscheidest #aoderb #wuerdestdu #helfen #shorts"
   },
   {
    "kanal": "youtube",
-   "dueAt": "2026-12-15T18:00:00+01:00",
+   "dueAt": "2026-12-21T18:00:00+01:00",
    "datei": "64-du-entscheidest-11-millionen-oder-liebe.mp4",
    "titel": "10 Millionen Euro, aber nie wieder verliebt? Du entscheidest! #shorts",
    "text": "A: zehn Millionen, nie wieder verliebt. B: die Liebe behalten. Schreib A oder B in die Kommentare. Ich zähle eure Stimmen mit.\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#duentscheidest #aoderb #wuerdestdu #liebe #shorts"
