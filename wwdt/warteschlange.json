@@ -1,5 +1,5 @@
 {
- "hinweis": "Warteschlange fuer die Cloud-Routine 'Buffer nachfuellen'. Reihenfolge = Prioritaet. Ein Eintrag wird nur eingeplant, wenn sein Video in Buffer noch nicht vorkommt. | 25.11.2026: 26.-29.11. reserviert fuer POV-Filme (Regeln 2, Rotes Licht 2, Bus, Holztransporter), manuell in Buffer; A/B ab 30.11. verschoben. | 26.11.2026: POV-Thriller 80-83 fuer TikTok je 21 Uhr am 26.-29.11. vorne eingereiht; YouTube laedt Claude direkt in Studio hoch (Buffer-YT-Tageslimit). | 02.12.2026: POV-Thriller 114-116 (Weihnachtsmarkt, Nachsitzen, Aufzug) – TikTok 3.-5.12. 21 Uhr, YouTube 8.-10.12. 18 Uhr. | 02.12.2026: max. 2 YouTube-Uploads/Tag – Du-entscheidest 7-11 + Kaffee auf 11.-16.12. verschoben; Feueralarm 4 (117) + ganzer Film (118) laedt Claude direkt in Studio hoch (3.12./7.12.); Feueralarm 2-4 TikTok 6.-8.12. 21 Uhr. | 02.12.2026: Fakten-Cartoon-Test 119 (Menschen-Wecker) – YT 10.12. 12:07 direkt, TikTok 10.12. 16 Uhr.",
+ "hinweis": "Warteschlange fuer die Cloud-Routine 'Buffer nachfuellen'. Reihenfolge = Prioritaet. Ein Eintrag wird nur eingeplant, wenn sein Video in Buffer noch nicht vorkommt. | 25.11.2026: 26.-29.11. reserviert fuer POV-Filme (Regeln 2, Rotes Licht 2, Bus, Holztransporter), manuell in Buffer; A/B ab 30.11. verschoben. | 26.11.2026: POV-Thriller 80-83 fuer TikTok je 21 Uhr am 26.-29.11. vorne eingereiht; YouTube laedt Claude direkt in Studio hoch (Buffer-YT-Tageslimit). | 02.12.2026: POV-Thriller 114-116 (Weihnachtsmarkt, Nachsitzen, Aufzug) – TikTok 3.-5.12. 21 Uhr, YouTube 8.-10.12. 18 Uhr. | 02.12.2026: max. 2 YouTube-Uploads/Tag – Du-entscheidest 7-11 + Kaffee auf 11.-16.12. verschoben; Feueralarm 4 (117) + ganzer Film (118) laedt Claude direkt in Studio hoch (3.12./7.12.); Feueralarm 2-4 TikTok 6.-8.12. 21 Uhr. | 02.12.2026: Fakten-Cartoon-Test 119 (Menschen-Wecker) – YT 10.12. 12:07 direkt, TikTok 10.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 120 (Laternenanzünder) – YT 11.12. 12:07 direkt, TikTok 11.12. 16 Uhr.",
  "basis_url": "https://raw.githubusercontent.com/yigitk1806-beep/werwars-uploads/main/wwdt/videos/",
  "eintraege": [
   {
@@ -438,6 +438,12 @@
    "dueAt": "2026-12-10T16:00:00+01:00",
    "datei": "119-fakt-menschenwecker.mp4",
    "text": "Früher hat dich kein Wecker geweckt – sondern ein MENSCH 😳 Mit Stock oder Blasrohr und Erbsen! Aber wer hat den Wecker geweckt? 👇 #früher #fakten #geschichte #wusstestdu #fyp"
+  },
+  {
+   "kanal": "tiktok",
+   "dueAt": "2026-12-11T16:00:00+01:00",
+   "datei": "120-fakt-laternenanzuender.mp4",
+   "text": "Früher wurde JEDE Laterne von Hand angezündet 😳 Und in Berlin brennen heute noch über 17.000 Gaslaternen! Schon mal eine gesehen? 👇 #früher #berlin #fakten #wusstestdu #fyp"
   }
  ]
 }
