@@ -1,5 +1,5 @@
 {
- "hinweis": "Warteschlange fuer die Cloud-Routine 'Buffer nachfuellen'. Reihenfolge = Prioritaet. Ein Eintrag wird nur eingeplant, wenn sein Video in Buffer noch nicht vorkommt. | 25.11.2026: 26.-29.11. reserviert fuer POV-Filme (Regeln 2, Rotes Licht 2, Bus, Holztransporter), manuell in Buffer; A/B ab 30.11. verschoben. | 26.11.2026: POV-Thriller 80-83 fuer TikTok je 21 Uhr am 26.-29.11. vorne eingereiht; YouTube laedt Claude direkt in Studio hoch (Buffer-YT-Tageslimit).",
+ "hinweis": "Warteschlange fuer die Cloud-Routine 'Buffer nachfuellen'. Reihenfolge = Prioritaet. Ein Eintrag wird nur eingeplant, wenn sein Video in Buffer noch nicht vorkommt. | 25.11.2026: 26.-29.11. reserviert fuer POV-Filme (Regeln 2, Rotes Licht 2, Bus, Holztransporter), manuell in Buffer; A/B ab 30.11. verschoben. | 26.11.2026: POV-Thriller 80-83 fuer TikTok je 21 Uhr am 26.-29.11. vorne eingereiht; YouTube laedt Claude direkt in Studio hoch (Buffer-YT-Tageslimit). | 02.12.2026: POV-Thriller 114-116 (Weihnachtsmarkt, Nachsitzen, Aufzug) – TikTok 3.-5.12. 21 Uhr, YouTube 8.-10.12. 18 Uhr.",
  "basis_url": "https://raw.githubusercontent.com/yigitk1806-beep/werwars-uploads/main/wwdt/videos/",
  "eintraege": [
   {
@@ -378,6 +378,42 @@
    "dueAt": "2026-12-09T16:00:00+01:00",
    "datei": "108-vergleich3d-tk-frisch.mp4",
    "text": "Tiefkühl oder frisch – was ist gesünder? 🥦❄️ Hättest du das gedacht? 👇 #gemüse #vergleich #waswürdestdutun"
+  },
+  {
+   "kanal": "tiktok",
+   "dueAt": "2026-12-03T21:00:00+01:00",
+   "datei": "114-weihnachtsmarkt.mp4",
+   "text": "Mama sagt GEH MIT. Security sagt BLEIB. Wem glaubst du? 🎅😨 #weihnachtsmarkt #pov #waswürdestdutun #animation #fyp"
+  },
+  {
+   "kanal": "youtube",
+   "dueAt": "2026-12-08T18:00:00+01:00",
+   "datei": "114-weihnachtsmarkt.mp4",
+   "text": "Mama sagt GEH MIT. Security sagt BLEIB. Wem glaubst du? 🎅😨 #shorts #pov #weihnachtsmarkt"
+  },
+  {
+   "kanal": "tiktok",
+   "dueAt": "2026-12-04T21:00:00+01:00",
+   "datei": "115-nachsitzen.mp4",
+   "text": "Nachsitzen. Der Lehrer kommt nicht zurück. Dann klopft der Hausmeister… Machst du auf? 😨 #nachsitzen #schule #pov #waswürdestdutun #fyp"
+  },
+  {
+   "kanal": "youtube",
+   "dueAt": "2026-12-09T18:00:00+01:00",
+   "datei": "115-nachsitzen.mp4",
+   "text": "Nachsitzen: Can sagt KOMM RAUS. Die Durchsage sagt BLEIB. Wem glaubst du? 😨 #shorts #pov #schule"
+  },
+  {
+   "kanal": "tiktok",
+   "dueAt": "2026-12-05T21:00:00+01:00",
+   "datei": "116-aufzug.mp4",
+   "text": "Stromausfall im Aufzug. Er sagt KLETTER RAUS. Der Notruf sagt BLEIB DRIN. Wem glaubst du? 😱 #aufzug #blackout #pov #waswürdestdutun #fyp"
+  },
+  {
+   "kanal": "youtube",
+   "dueAt": "2026-12-10T18:00:00+01:00",
+   "datei": "116-aufzug.mp4",
+   "text": "Stromausfall im Aufzug: Er sagt KLETTER RAUS, der Notruf sagt BLEIB DRIN. Wem glaubst du? 😱 #shorts #pov #blackout"
   }
  ]
 }
