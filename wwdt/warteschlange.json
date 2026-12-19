@@ -1,5 +1,5 @@
 {
- "hinweis": "Warteschlange fuer die Cloud-Routine 'Buffer nachfuellen'. Reihenfolge = Prioritaet. Ein Eintrag wird nur eingeplant, wenn sein Video in Buffer noch nicht vorkommt. | 25.11.2026: 26.-29.11. reserviert fuer POV-Filme (Regeln 2, Rotes Licht 2, Bus, Holztransporter), manuell in Buffer; A/B ab 30.11. verschoben. | 26.11.2026: POV-Thriller 80-83 fuer TikTok je 21 Uhr am 26.-29.11. vorne eingereiht; YouTube laedt Claude direkt in Studio hoch (Buffer-YT-Tageslimit). | 02.12.2026: POV-Thriller 114-116 (Weihnachtsmarkt, Nachsitzen, Aufzug) – TikTok 3.-5.12. 21 Uhr, YouTube 8.-10.12. 18 Uhr. | 02.12.2026: max. 2 YouTube-Uploads/Tag – Du-entscheidest 7-11 + Kaffee auf 11.-16.12. verschoben; Feueralarm 4 (117) + ganzer Film (118) laedt Claude direkt in Studio hoch (3.12./7.12.); Feueralarm 2-4 TikTok 6.-8.12. 21 Uhr. | 02.12.2026: Fakten-Cartoon-Test 119 (Menschen-Wecker) – YT 10.12. 12:07 direkt, TikTok 10.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 120 (Laternenanzünder) – YT 11.12. 12:07 direkt, TikTok 11.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 121 (Eismann) – YT 12.12. 12:07 direkt, TikTok 12.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 122 (Kegeljunge) – YT 13.12. 12:07 direkt, TikTok 13.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 123 (LKW-Liftachse) – TikTok 14.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 124 (Flugzeugtür) – TikTok 15.12. 16 Uhr. | 02.12.2026: POV-Thriller 125 (Spieler 3) – TikTok 2026-12-09 21 Uhr. | 02.12.2026: Ton von 9 älteren Videos korrigiert (Übersteuerung/Lautheit); TikTok 87+88 auf 22:15 verschoben (keine Doppelbelegung 21 Uhr). | 02.12.2026: POV-Thriller 126 (Papa an der Tür) – TikTok 2026-12-10 21 Uhr. | 02.12.2026: YouTube Du-entscheidest 7-11 + Kaffee auf 17.-22.12.; Spieler 3 (125) 11.12., Papa (126) 12.12., LKW (123) 13.12., Flugtür (124) 14.12. je ~18 Uhr direkt in Studio. | 02.12.2026: Geister-POV 127 (Babyphone, Zuschauerwunsch) – TikTok 2026-12-11 21 Uhr, YouTube 14.12. 20:07 direkt. | 03.12.2026: YouTube jetzt nur noch über diese Liste + Buffer (1/Tag, ~18 Uhr), keine Session-Crons mehr. | 11.12.2026: POV-Thriller 143 (Nachsitzen Teil 2) – TikTok 21.12. 21 Uhr, YouTube 8.1.2027 18 Uhr (erster freier Tag). | 11.12.2026: Neuer Cartoon-POV-Stil (Sofa 144) – YouTube 11.12. 19:30 per Warteschlange (Buffer-Connector braucht neue Anmeldung), TikTok 13.12. 13 Uhr. | 11.12.2026: Tasche 145 – YT 12.12. 13 Uhr, TikTok 14.12. 13 Uhr. | 12.12.2026: Ton von 144 und 145 mit earshot-Sounds neu gemischt; YT 144 am 12.12. 20 Uhr (11.12. verpasst), 145 am 13.12. 20 Uhr. | 16.12.2026: Yusuf: KEINE Vergleichsvideos mehr auf diesem Kanal; 54 + 104-108 aus YouTube entfernt (Dateien bleiben). | 16.12.2026: 146 Wahrheit oder Pflicht Teil 4 – YT 22.12. 18 Uhr, TikTok 22.12. 21 Uhr. | 16.12.2026: Raunacht-Reihe Nacht 1 (146 Wilde Jagd) – YT 17.12. 18 Uhr statt 130 Gladbeck (Gladbeck ans Ende, 9.1.), TikTok 23.12. 21 Uhr. | 17.12.2026: 147 In dieser Stadt 1 (Schatten) – TikTok 24.12. 21 Uhr, YouTube 31.12. 18 Uhr.",
+ "hinweis": "Warteschlange fuer die Cloud-Routine 'Buffer nachfuellen'. Reihenfolge = Prioritaet. Ein Eintrag wird nur eingeplant, wenn sein Video in Buffer noch nicht vorkommt. | 25.11.2026: 26.-29.11. reserviert fuer POV-Filme (Regeln 2, Rotes Licht 2, Bus, Holztransporter), manuell in Buffer; A/B ab 30.11. verschoben. | 26.11.2026: POV-Thriller 80-83 fuer TikTok je 21 Uhr am 26.-29.11. vorne eingereiht; YouTube laedt Claude direkt in Studio hoch (Buffer-YT-Tageslimit). | 02.12.2026: POV-Thriller 114-116 (Weihnachtsmarkt, Nachsitzen, Aufzug) – TikTok 3.-5.12. 21 Uhr, YouTube 8.-10.12. 18 Uhr. | 02.12.2026: max. 2 YouTube-Uploads/Tag – Du-entscheidest 7-11 + Kaffee auf 11.-16.12. verschoben; Feueralarm 4 (117) + ganzer Film (118) laedt Claude direkt in Studio hoch (3.12./7.12.); Feueralarm 2-4 TikTok 6.-8.12. 21 Uhr. | 02.12.2026: Fakten-Cartoon-Test 119 (Menschen-Wecker) – YT 10.12. 12:07 direkt, TikTok 10.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 120 (Laternenanzünder) – YT 11.12. 12:07 direkt, TikTok 11.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 121 (Eismann) – YT 12.12. 12:07 direkt, TikTok 12.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 122 (Kegeljunge) – YT 13.12. 12:07 direkt, TikTok 13.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 123 (LKW-Liftachse) – TikTok 14.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 124 (Flugzeugtür) – TikTok 15.12. 16 Uhr. | 02.12.2026: POV-Thriller 125 (Spieler 3) – TikTok 2026-12-09 21 Uhr. | 02.12.2026: Ton von 9 älteren Videos korrigiert (Übersteuerung/Lautheit); TikTok 87+88 auf 22:15 verschoben (keine Doppelbelegung 21 Uhr). | 02.12.2026: POV-Thriller 126 (Papa an der Tür) – TikTok 2026-12-10 21 Uhr. | 02.12.2026: YouTube Du-entscheidest 7-11 + Kaffee auf 17.-22.12.; Spieler 3 (125) 11.12., Papa (126) 12.12., LKW (123) 13.12., Flugtür (124) 14.12. je ~18 Uhr direkt in Studio. | 02.12.2026: Geister-POV 127 (Babyphone, Zuschauerwunsch) – TikTok 2026-12-11 21 Uhr, YouTube 14.12. 20:07 direkt. | 03.12.2026: YouTube jetzt nur noch über diese Liste + Buffer (1/Tag, ~18 Uhr), keine Session-Crons mehr. | 11.12.2026: POV-Thriller 143 (Nachsitzen Teil 2) – TikTok 21.12. 21 Uhr, YouTube 8.1.2027 18 Uhr (erster freier Tag). | 11.12.2026: Neuer Cartoon-POV-Stil (Sofa 144) – YouTube 11.12. 19:30 per Warteschlange (Buffer-Connector braucht neue Anmeldung), TikTok 13.12. 13 Uhr. | 11.12.2026: Tasche 145 – YT 12.12. 13 Uhr, TikTok 14.12. 13 Uhr. | 12.12.2026: Ton von 144 und 145 mit earshot-Sounds neu gemischt; YT 144 am 12.12. 20 Uhr (11.12. verpasst), 145 am 13.12. 20 Uhr. | 16.12.2026: Yusuf: KEINE Vergleichsvideos mehr auf diesem Kanal; 54 + 104-108 aus YouTube entfernt (Dateien bleiben). | 16.12.2026: 146 Wahrheit oder Pflicht Teil 4 – YT 22.12. 18 Uhr, TikTok 22.12. 21 Uhr. | 16.12.2026: Raunacht-Reihe Nacht 1 (146 Wilde Jagd) – YT 17.12. 18 Uhr statt 130 Gladbeck (Gladbeck ans Ende, 9.1.), TikTok 23.12. 21 Uhr. | 17.12.2026: 147 In dieser Stadt 1 (Schatten) – TikTok 24.12. 21 Uhr, YouTube 31.12. 18 Uhr. | 20.12.2026: YouTube nur noch Schul-/POV-Geschichten – Du entscheidest 7/10/11, Viral 123/124, Fakten 119-122, Fall Gladbeck aus dem YT-Plan, Kaffee (54) aus Buffer; 141-154 nach vorne (21.12.-1.1.).",
  "basis_url": "https://raw.githubusercontent.com/yigitk1806-beep/werwars-uploads/main/wwdt/videos/",
  "eintraege": [
   {
@@ -594,20 +594,6 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2026-12-21T18:00:00+01:00",
-   "datei": "64-du-entscheidest-11-millionen-oder-liebe.mp4",
-   "titel": "10 Millionen Euro, aber nie wieder verliebt? Du entscheidest! #shorts",
-   "text": "A: zehn Millionen, nie wieder verliebt. B: die Liebe behalten. Schreib A oder B in die Kommentare. Ich zähle eure Stimmen mit.\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#duentscheidest #aoderb #wuerdestdu #liebe #shorts"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2026-12-23T18:00:00+01:00",
-   "datei": "60-du-entscheidest-7-ewig-25-oder-150.mp4",
-   "titel": "Für immer 25 oder 150 Jahre leben? Du entscheidest! #shorts",
-   "text": "A: für immer 25. B: 150 Jahre leben. Was nimmst du? Schreib A oder B in die Kommentare.\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#duentscheidest #aoderb #shorts"
-  },
-  {
-   "kanal": "youtube",
    "dueAt": "2026-12-24T18:00:00+01:00",
    "datei": "82-falsches-taxi.mp4",
    "titel": "Falsches Taxi: Würdest du aussteigen? 😨 #shorts #pov",
@@ -615,56 +601,7 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2026-12-25T18:00:00+01:00",
-   "datei": "123-viral-lkw-liftachse.mp4",
-   "titel": "Warum fahren manche LKW mit einem Rad in der Luft? 🤔🚛 #shorts",
-   "text": "Das ist eine Liftachse: Ist der LKW leer oder halb voll, wird sie hochgeklappt – weniger Reibung, weniger Reifenabrieb (vor allem in Kurven) und laut Volvo bis zu 4 % weniger Sprit. Voll beladen kommt sie wieder runter. Schon mal auf der Autobahn gesehen? 👇\\n\\nQuellen: Lexikon „Liftachse“, SAF-Holland, Volvo Trucks.\\n\\n#lkw #autobahn #wusstestdu #fakten #shorts"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2026-12-26T18:00:00+01:00",
-   "datei": "124-viral-flugzeugtuer.mp4",
-   "titel": "Was passiert, wenn jemand im Flugzeug die Tür aufmacht? ✈️😳 #shorts",
-   "text": "Gar nichts: In 10 km Höhe drückt der höhere Luftdruck in der Kabine die Tür wie einen Stöpsel in den Rahmen – und die Tür ist größer als die Öffnung. Man müsste gegen mehrere Tonnen ankommen. Erst am Boden, wenn der Druck ausgeglichen ist, geht sie auf. Hättest du das gewusst? 👇\\n\\nQuellen: Fortune, National Geographic, AFAR.\\n\\n#flugzeug #fliegen #wusstestdu #fakten #shorts"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2026-12-27T18:00:00+01:00",
-   "datei": "119-fakt-menschenwecker.mp4",
-   "titel": "Früher hat dich ein MENSCH geweckt 😳 (mit Erbsen!) #shorts #früher",
-   "text": "Bevor es Wecker gab, wurden Menschen bezahlt, um dich zu wecken: Sie klopften mit langen Stöcken an die Fenster – in London schoss eine Frau sogar getrocknete Erbsen mit einem Blasrohr an die Scheiben. Aber wer hat eigentlich den Menschen-Wecker geweckt? Schreib deine Theorie in die Kommentare 👇\\n\\nQuellen: Wikipedia „Knocker-up“, Atlas Obscura, Snopes.\\n\\n#früher #fakten #geschichte #wusstestdu #shorts"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2026-12-28T18:00:00+01:00",
-   "datei": "120-fakt-laternenanzuender.mp4",
-   "titel": "Früher wurde JEDE Laterne von Hand angezündet 😳 #shorts #früher",
-   "text": "Jeden Abend lief ein Laternenanzünder mit einem langen Stab durch die Straßen – und jeden Morgen wieder, um alle auszumachen. In Berlin brennen heute noch rund 17.500 Gaslaternen (Senatsverwaltung, Stand 05/2025) – nur zündet sie heute eine Schaltuhr an. Schon mal eine gesehen? 👇\\n\\nQuelle: berlin.de – Fragen und Antworten zur Gasbeleuchtung.\\n\\n#früher #berlin #fakten #geschichte #shorts"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2026-12-29T18:00:00+01:00",
-   "datei": "121-fakt-eismann.mp4",
-   "titel": "Früher kam der EISMANN statt Kühlschrank 🧊😳 #shorts #früher",
-   "text": "Früher hatten die meisten keinen Kühlschrank: Im Winter wurde Eis aus zugefrorenen Seen gesägt, in Eiskellern gelagert – und im Sommer brachte der Eismann die Blöcke für den Eisschrank, mehrmals pro Woche. In Berlin sah man ihn noch bis in die 1950er. Hättest du das gedacht? 👇\\n\\nQuelle: Heintze, Eiskeller in Berlin und Brandenburg (vhkk.org / ak-brandenburg.de).\\n\\n#früher #berlin #fakten #geschichte #shorts"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2026-12-30T18:00:00+01:00",
-   "datei": "122-fakt-kegeljunge.mp4",
-   "titel": "Früher hat ein JUNGE die Kegel aufgestellt 😳🎳 #shorts #früher",
-   "text": "Bevor es Maschinen gab, saßen Jungs hinter der Bowlingbahn, stellten jeden Kegel von Hand auf und rollten dir die Kugel zurück. Ein Foto von Lewis Hine zeigt solche Pin Boys 1910 in New York – um 1 Uhr nachts. Erst ab 1952 übernahm die automatische Maschine (AMF Pinspotter) den Job. Hättest du den Job gemacht? 👇\\n\\nQuellen: Wikipedia „Pinsetter“ / „Pin boy“, Smithsonian Invention Stories.\\n\\n#früher #bowling #fakten #geschichte #shorts"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2027-01-05T18:00:00+01:00",
-   "datei": "63-du-entscheidest-10-geld-oder-helfen.mp4",
-   "titel": "100.000 € für dich oder einem Fremden helfen? Du entscheidest! #shorts",
-   "text": "A: das Geld für dich. B: einem Fremden helfen, der es dringend braucht. Schreib A oder B in die Kommentare. Ich zähle eure Stimmen mit.\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#duentscheidest #aoderb #wuerdestdu #helfen #shorts"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2027-01-06T18:00:00+01:00",
+   "dueAt": "2026-12-21T18:00:00+01:00",
    "datei": "141-pov-die-insel.mp4",
    "titel": "Er klopft um 23:40 – aber er war nie mit auf dem Boot. Würdest du ihn reinlassen? #shorts #pov",
    "text": "Die Insel – Tag 1. Sieben Fremde, ein Brief ohne Absender, eine Insel. Um 23:40 klopft Hannes an die Tür – aber er war nie mit auf dem Boot. 😨 Würdest du ihn reinlassen? A oder B 👇\n\nA = reinlassen, B = Tür zu. Schreib's in die Kommentare 👇\n\n#pov #horror #insel #hättestdusgemerkt #shorts"
@@ -677,7 +614,7 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2027-01-07T18:00:00+01:00",
+   "dueAt": "2026-12-23T18:00:00+01:00",
    "datei": "142-pov-gondel.mp4",
    "titel": "Der Liftwart sagt BLEIB. Der Fremde sagt SPRING. Wem glaubst du? #shorts #pov",
    "text": "Letzte Fahrt, 16:58. Die Gondel bleibt mitten über der Schlucht stehen. Der Liftwart funkt: „Du bist doch allein drin, oder?“ Der Fremde neben dir flüstert: „Sag ihm nicht, dass ich hier bin.“ 😨 Wem glaubst du? A oder B 👇\n\nA = Liftwart (bleiben), B = Fremder (springen). Schreib's in die Kommentare 👇\n\n#pov #horror #gondel #hättestdusgemerkt #shorts"
@@ -690,7 +627,7 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2027-01-08T18:00:00+01:00",
+   "dueAt": "2026-12-25T18:00:00+01:00",
    "datei": "143-pov-nachsitzen-2.mp4",
    "titel": "Der Hausmeister sagt MACH AUF. Herr Kranz sagt BLEIB. Wem glaubst du? 😨 Teil 2 #shorts #pov",
    "text": "Teil 2 von „Nachsitzen“. Ihr habt der Durchsage geglaubt – du bist drin geblieben. Aber das Sekretariat ist seit 16 Uhr zu. Wer hat dann die Durchsage gemacht? Und warum liegen die Autoschlüssel von Herrn Kranz noch auf dem Pult? 😨\n\nA = Hausmeister (aufmachen), B = Herr Kranz (sitzen bleiben). Schreib's in die Kommentare – die meisten Stimmen entscheiden Teil 3 👇\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#pov #horror #schule #teil2 #hättestdusgemerkt #shorts"
@@ -741,13 +678,6 @@
    "text": "Häng in den Raunächten NIE Wäsche auf. Sonst holt sie die Wilde Jagd. Hättest du geantwortet oder dich hingeworfen? Welche Sage als Nächstes? 👇\n\n#raunächte #wildejagd #sagen #horror #gruselgeschichte #hättestdusgemerkt #fürdich"
   },
   {
-   "kanal": "youtube",
-   "dueAt": "2027-01-09T18:00:00+01:00",
-   "datei": "130-fall-gladbeck.mp4",
-   "titel": "Hättest du das gesendet? Gladbeck 1988 #wahrerfall",
-   "text": "Gladbeck, 16. August 1988: Zwei Bankräuber nehmen Geiseln. 54 Stunden Flucht quer durch Deutschland – und Journalisten interviewen die Täter live. Danach ändert der Presserat seine Regeln.\n\nHättest du das gesendet? Schreib's in die Kommentare.\n\nQuellen: LG Essen, Urteil 22.03.1991; Deutscher Presserat, 07.09.1988.\n\n#wahrerfall #truecrime #shorts"
-  },
-  {
    "kanal": "tiktok",
    "dueAt": "2026-12-24T21:00:00+01:00",
    "datei": "147-in-dieser-stadt-1-schatten.mp4",
@@ -755,7 +685,7 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2026-12-31T18:00:00+01:00",
+   "dueAt": "2026-12-26T18:00:00+01:00",
    "datei": "147-in-dieser-stadt-1-schatten.mp4",
    "titel": "In dieser Stadt hat jedes Kind einen Schatten… außer mir 😨 #shorts",
    "text": "In dieser Stadt bekommt jedes Kind mit zehn einen Schatten aus dem Wald, der es für immer beschützt. Lena hat einen Fuchs, Ben einen Bären. Juna ist elf … und hinter ihr ist nichts. Dann verschwindet Bens kleine Schwester im Wald. 😨\n\nWelche Regel soll die nächste Stadt haben? Schreib's in die Kommentare 👇\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#indieserstadt #horror #animation #gruselgeschichte #hättestdusgemerkt #shorts"
@@ -768,7 +698,7 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2027-01-01T18:00:00+01:00",
+   "dueAt": "2026-12-27T18:00:00+01:00",
    "datei": "148-pov-stollen-1.mp4",
    "titel": "Was würdest du tun? Dem Förster folgen oder in den Stollen rennen? 😨 #shorts",
    "text": "Nachts kippt unser Schulbus in den Graben. Über Funk heißt es: „Wir holen nur ein Kind.“ Dann kommt ein Förster, zählt uns durch … und kennt meinen Namen. Eine unbekannte Nummer schreibt: Geh NICHT mit dem Förster. 😨\n\nDem Förster folgen oder in den Stollen rennen? Schreib's in die Kommentare 👇\n\nUnd lass ein Like und ein Abo da für Teil 2!\n\n#pov #horror #animation #waswürdestdutun #hättestdusgemerkt #shorts"
@@ -781,7 +711,7 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2027-01-02T18:00:00+01:00",
+   "dueAt": "2026-12-28T18:00:00+01:00",
    "datei": "149-wop-teil-5.mp4",
    "titel": "Wahrheit oder Pflicht – Teil 5: Hannah spielt mit. Nova sagt PFLICHT 😨 #shorts #WahrheitOderPflicht",
    "text": "Hannah fragt aus dem Keller: „Wahrheit oder Pflicht … Nova?“ Nova sagt Pflicht. Jetzt muss Sam die Flasche drehen – und wen sie trifft, der kommt runter. Dann vibriert Sams Handy: „Dreh, Sam. Sonst erzähl ich's.“ 😨\n\nWas hat Sam letztes Jahr getan? Schreib's in die Kommentare 👇 Teil 6: Wahrheit oder Pflicht?\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#WahrheitOderPflicht #pov #horror #animation #hättestdusgemerkt #shorts"
@@ -794,7 +724,7 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2027-01-03T18:00:00+01:00",
+   "dueAt": "2026-12-29T18:00:00+01:00",
    "datei": "150-lockdown-1.mp4",
    "titel": "Lockdown: „Ich bin's, Herr Brandt!“ – aber Herr Brandt ist krank 😨 Würdest du aufmachen? #shorts #pov",
    "text": "Lockdown an der Schule. Alle verstecken sich hinter den Tischen. Dann klopft es: „Macht auf, ich bin's, Herr Brandt!“ Aber Herr Brandt ist heute krank … und unter der Tür ist kein Schatten. 😨\n\nWürdest du aufmachen? A oder B – schreib's in die Kommentare, Teil 2 entscheidest DU 👇\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#lockdown #pov #horror #animation #hättestdusgemerkt #shorts"
@@ -807,7 +737,7 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2027-01-04T18:00:00+01:00",
+   "dueAt": "2026-12-30T18:00:00+01:00",
    "datei": "151-lehrer-kurz-weg-1.mp4",
    "titel": "Die Lehrerin ist 5 Minuten weg … wir sind 24, aber 25 sitzen im Raum 😨 #shorts #pov",
    "text": "Die Lehrerin geht kurz raus. Sam zählt durch: 25. Auf der Liste stehen aber nur 24. Wer sitzt da ganz hinten? 😨\n\nHättest du's gemerkt? Tipp: Hör dir den Anfang nochmal an 👀 Schreib's in die Kommentare 👇\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#schule #pov #horror #animation #hättestdusgemerkt #shorts"
@@ -826,7 +756,7 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2027-01-10T18:00:00+01:00",
+   "dueAt": "2026-12-31T18:00:00+01:00",
    "datei": "153-ochs-am-berg.mp4",
    "titel": "Wer sich bewegt, wenn sie sich umdreht, bleibt für immer 😨 Ochs am Berg beim Nachsitzen #shorts #pov",
    "text": "Nachsitzen bei der Vertretung. Ihre Regel: Wer sich bewegt, wenn sie sich umdreht, bleibt für immer hier. Die Tür ist offen – also rennen wir, wenn sie an die Tafel schreibt. Eins … zwei … drei! 😨\n\nHättest du es zur Tür geschafft? Schreib's in die Kommentare 👇 Teil 2: Was ist hinter der Tür?\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#schule #pov #horror #animation #hättestdusgemerkt #shorts"
@@ -839,7 +769,7 @@
   },
   {
    "kanal": "youtube",
-   "dueAt": "2027-01-11T18:00:00+01:00",
+   "dueAt": "2027-01-01T18:00:00+01:00",
    "datei": "154-hausmeister.mp4",
    "titel": "Der Hausmeister findet uns – und hat Angst 😨 Versteckt in der Schule #shorts #pov",
    "text": "Mutprobe: Wir verstecken uns nach Schulschluss im Klassenzimmer. Dann kommt der Hausmeister mit seiner Taschenlampe … und findet Sams Rucksack. Aber er schimpft nicht. Er hat Angst. „Ihr müsst hier raus. Bevor sie aufwacht.“ 😨\n\nHättest du sie gemerkt? Schreib's in die Kommentare 👇\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#schule #pov #horror #animation #hättestdusgemerkt #shorts"
