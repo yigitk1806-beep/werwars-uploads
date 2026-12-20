@@ -1,5 +1,5 @@
 {
- "hinweis": "Warteschlange fuer die Cloud-Routine 'Buffer nachfuellen'. Reihenfolge = Prioritaet. Ein Eintrag wird nur eingeplant, wenn sein Video in Buffer noch nicht vorkommt. | 25.11.2026: 26.-29.11. reserviert fuer POV-Filme (Regeln 2, Rotes Licht 2, Bus, Holztransporter), manuell in Buffer; A/B ab 30.11. verschoben. | 26.11.2026: POV-Thriller 80-83 fuer TikTok je 21 Uhr am 26.-29.11. vorne eingereiht; YouTube laedt Claude direkt in Studio hoch (Buffer-YT-Tageslimit). | 02.12.2026: POV-Thriller 114-116 (Weihnachtsmarkt, Nachsitzen, Aufzug) – TikTok 3.-5.12. 21 Uhr, YouTube 8.-10.12. 18 Uhr. | 02.12.2026: max. 2 YouTube-Uploads/Tag – Du-entscheidest 7-11 + Kaffee auf 11.-16.12. verschoben; Feueralarm 4 (117) + ganzer Film (118) laedt Claude direkt in Studio hoch (3.12./7.12.); Feueralarm 2-4 TikTok 6.-8.12. 21 Uhr. | 02.12.2026: Fakten-Cartoon-Test 119 (Menschen-Wecker) – YT 10.12. 12:07 direkt, TikTok 10.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 120 (Laternenanzünder) – YT 11.12. 12:07 direkt, TikTok 11.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 121 (Eismann) – YT 12.12. 12:07 direkt, TikTok 12.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 122 (Kegeljunge) – YT 13.12. 12:07 direkt, TikTok 13.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 123 (LKW-Liftachse) – TikTok 14.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 124 (Flugzeugtür) – TikTok 15.12. 16 Uhr. | 02.12.2026: POV-Thriller 125 (Spieler 3) – TikTok 2026-12-09 21 Uhr. | 02.12.2026: Ton von 9 älteren Videos korrigiert (Übersteuerung/Lautheit); TikTok 87+88 auf 22:15 verschoben (keine Doppelbelegung 21 Uhr). | 02.12.2026: POV-Thriller 126 (Papa an der Tür) – TikTok 2026-12-10 21 Uhr. | 02.12.2026: YouTube Du-entscheidest 7-11 + Kaffee auf 17.-22.12.; Spieler 3 (125) 11.12., Papa (126) 12.12., LKW (123) 13.12., Flugtür (124) 14.12. je ~18 Uhr direkt in Studio. | 02.12.2026: Geister-POV 127 (Babyphone, Zuschauerwunsch) – TikTok 2026-12-11 21 Uhr, YouTube 14.12. 20:07 direkt. | 03.12.2026: YouTube jetzt nur noch über diese Liste + Buffer (1/Tag, ~18 Uhr), keine Session-Crons mehr. | 11.12.2026: POV-Thriller 143 (Nachsitzen Teil 2) – TikTok 21.12. 21 Uhr, YouTube 8.1.2027 18 Uhr (erster freier Tag). | 11.12.2026: Neuer Cartoon-POV-Stil (Sofa 144) – YouTube 11.12. 19:30 per Warteschlange (Buffer-Connector braucht neue Anmeldung), TikTok 13.12. 13 Uhr. | 11.12.2026: Tasche 145 – YT 12.12. 13 Uhr, TikTok 14.12. 13 Uhr. | 12.12.2026: Ton von 144 und 145 mit earshot-Sounds neu gemischt; YT 144 am 12.12. 20 Uhr (11.12. verpasst), 145 am 13.12. 20 Uhr. | 16.12.2026: Yusuf: KEINE Vergleichsvideos mehr auf diesem Kanal; 54 + 104-108 aus YouTube entfernt (Dateien bleiben). | 16.12.2026: 146 Wahrheit oder Pflicht Teil 4 – YT 22.12. 18 Uhr, TikTok 22.12. 21 Uhr. | 16.12.2026: Raunacht-Reihe Nacht 1 (146 Wilde Jagd) – YT 17.12. 18 Uhr statt 130 Gladbeck (Gladbeck ans Ende, 9.1.), TikTok 23.12. 21 Uhr. | 17.12.2026: 147 In dieser Stadt 1 (Schatten) – TikTok 24.12. 21 Uhr, YouTube 31.12. 18 Uhr. | 20.12.2026: YouTube nur noch Schul-/POV-Geschichten – Du entscheidest 7/10/11, Viral 123/124, Fakten 119-122, Fall Gladbeck aus dem YT-Plan, Kaffee (54) aus Buffer; 141-154 nach vorne (21.12.-1.1.).",
+ "hinweis": "Warteschlange fuer die Cloud-Routine 'Buffer nachfuellen'. Reihenfolge = Prioritaet. Ein Eintrag wird nur eingeplant, wenn sein Video in Buffer noch nicht vorkommt. | 25.11.2026: 26.-29.11. reserviert fuer POV-Filme (Regeln 2, Rotes Licht 2, Bus, Holztransporter), manuell in Buffer; A/B ab 30.11. verschoben. | 26.11.2026: POV-Thriller 80-83 fuer TikTok je 21 Uhr am 26.-29.11. vorne eingereiht; YouTube laedt Claude direkt in Studio hoch (Buffer-YT-Tageslimit). | 02.12.2026: POV-Thriller 114-116 (Weihnachtsmarkt, Nachsitzen, Aufzug) – TikTok 3.-5.12. 21 Uhr, YouTube 8.-10.12. 18 Uhr. | 02.12.2026: max. 2 YouTube-Uploads/Tag – Du-entscheidest 7-11 + Kaffee auf 11.-16.12. verschoben; Feueralarm 4 (117) + ganzer Film (118) laedt Claude direkt in Studio hoch (3.12./7.12.); Feueralarm 2-4 TikTok 6.-8.12. 21 Uhr. | 02.12.2026: Fakten-Cartoon-Test 119 (Menschen-Wecker) – YT 10.12. 12:07 direkt, TikTok 10.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 120 (Laternenanzünder) – YT 11.12. 12:07 direkt, TikTok 11.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 121 (Eismann) – YT 12.12. 12:07 direkt, TikTok 12.12. 16 Uhr. | 02.12.2026: Fakten-Cartoon 122 (Kegeljunge) – YT 13.12. 12:07 direkt, TikTok 13.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 123 (LKW-Liftachse) – TikTok 14.12. 16 Uhr. | 02.12.2026: Viral-Cartoon 124 (Flugzeugtür) – TikTok 15.12. 16 Uhr. | 02.12.2026: POV-Thriller 125 (Spieler 3) – TikTok 2026-12-09 21 Uhr. | 02.12.2026: Ton von 9 älteren Videos korrigiert (Übersteuerung/Lautheit); TikTok 87+88 auf 22:15 verschoben (keine Doppelbelegung 21 Uhr). | 02.12.2026: POV-Thriller 126 (Papa an der Tür) – TikTok 2026-12-10 21 Uhr. | 02.12.2026: YouTube Du-entscheidest 7-11 + Kaffee auf 17.-22.12.; Spieler 3 (125) 11.12., Papa (126) 12.12., LKW (123) 13.12., Flugtür (124) 14.12. je ~18 Uhr direkt in Studio. | 02.12.2026: Geister-POV 127 (Babyphone, Zuschauerwunsch) – TikTok 2026-12-11 21 Uhr, YouTube 14.12. 20:07 direkt. | 03.12.2026: YouTube jetzt nur noch über diese Liste + Buffer (1/Tag, ~18 Uhr), keine Session-Crons mehr. | 11.12.2026: POV-Thriller 143 (Nachsitzen Teil 2) – TikTok 21.12. 21 Uhr, YouTube 8.1.2027 18 Uhr (erster freier Tag). | 11.12.2026: Neuer Cartoon-POV-Stil (Sofa 144) – YouTube 11.12. 19:30 per Warteschlange (Buffer-Connector braucht neue Anmeldung), TikTok 13.12. 13 Uhr. | 11.12.2026: Tasche 145 – YT 12.12. 13 Uhr, TikTok 14.12. 13 Uhr. | 12.12.2026: Ton von 144 und 145 mit earshot-Sounds neu gemischt; YT 144 am 12.12. 20 Uhr (11.12. verpasst), 145 am 13.12. 20 Uhr. | 16.12.2026: Yusuf: KEINE Vergleichsvideos mehr auf diesem Kanal; 54 + 104-108 aus YouTube entfernt (Dateien bleiben). | 16.12.2026: 146 Wahrheit oder Pflicht Teil 4 – YT 22.12. 18 Uhr, TikTok 22.12. 21 Uhr. | 16.12.2026: Raunacht-Reihe Nacht 1 (146 Wilde Jagd) – YT 17.12. 18 Uhr statt 130 Gladbeck (Gladbeck ans Ende, 9.1.), TikTok 23.12. 21 Uhr. | 17.12.2026: 147 In dieser Stadt 1 (Schatten) – TikTok 24.12. 21 Uhr, YouTube 31.12. 18 Uhr. | 20.12.2026: YouTube nur noch Schul-/POV-Geschichten – Du entscheidest 7/10/11, Viral 123/124, Fakten 119-122, Fall Gladbeck aus dem YT-Plan, Kaffee (54) aus Buffer; 141-154 nach vorne (21.12.-1.1.). | 20.12.2026: 150/151/153/154 zurückgestellt (Umbau auf Amok-Figuren), Einträge in zurueckgestellt-amoklook.json.",
  "basis_url": "https://raw.githubusercontent.com/yigitk1806-beep/werwars-uploads/main/wwdt/videos/",
  "eintraege": [
   {
@@ -718,61 +718,9 @@
   },
   {
    "kanal": "tiktok",
-   "dueAt": "2026-12-27T21:00:00+01:00",
-   "datei": "150-lockdown-1.mp4",
-   "text": "Lockdown an der Schule 😨 Es klopft: „Ich bin's, Herr Brandt!“ … aber Herr Brandt ist krank. Würdest du aufmachen? A oder B 👇\n\n#lockdown #pov #horror #animation #hättestdusgemerkt #fürdich"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2026-12-29T18:00:00+01:00",
-   "datei": "150-lockdown-1.mp4",
-   "titel": "Lockdown: „Ich bin's, Herr Brandt!“ – aber Herr Brandt ist krank 😨 Würdest du aufmachen? #shorts #pov",
-   "text": "Lockdown an der Schule. Alle verstecken sich hinter den Tischen. Dann klopft es: „Macht auf, ich bin's, Herr Brandt!“ Aber Herr Brandt ist heute krank … und unter der Tür ist kein Schatten. 😨\n\nWürdest du aufmachen? A oder B – schreib's in die Kommentare, Teil 2 entscheidest DU 👇\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#lockdown #pov #horror #animation #hättestdusgemerkt #shorts"
-  },
-  {
-   "kanal": "tiktok",
-   "dueAt": "2026-12-28T21:00:00+01:00",
-   "datei": "151-lehrer-kurz-weg-1.mp4",
-   "text": "Die Lehrerin ist 5 Minuten weg. Wir zählen durch: 25 … aber auf der Liste stehen nur 24 😨 Hättest du's gemerkt? Wer ist die 25.? 👇\n\n#schule #pov #horror #animation #hättestdusgemerkt #fürdich"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2026-12-30T18:00:00+01:00",
-   "datei": "151-lehrer-kurz-weg-1.mp4",
-   "titel": "Die Lehrerin ist 5 Minuten weg … wir sind 24, aber 25 sitzen im Raum 😨 #shorts #pov",
-   "text": "Die Lehrerin geht kurz raus. Sam zählt durch: 25. Auf der Liste stehen aber nur 24. Wer sitzt da ganz hinten? 😨\n\nHättest du's gemerkt? Tipp: Hör dir den Anfang nochmal an 👀 Schreib's in die Kommentare 👇\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#schule #pov #horror #animation #hättestdusgemerkt #shorts"
-  },
-  {
-   "kanal": "tiktok",
    "dueAt": "2026-12-29T21:00:00+01:00",
    "datei": "152-jedes-mal-fehlt-einer.mp4",
    "text": "Jedes Mal, wenn das Licht ausgeht, fehlt einer aus unserer Klasse 😨 Wer verschwindet als Nächstes? 👇\n\n#schule #pov #horror #animation #hättestdusgemerkt #fürdich"
-  },
-  {
-   "kanal": "tiktok",
-   "dueAt": "2026-12-30T21:00:00+01:00",
-   "datei": "153-ochs-am-berg.mp4",
-   "text": "Ochs am Berg beim Nachsitzen 😨 Wer sich bewegt, wenn sie sich umdreht, bleibt für immer. Hättest du es zur Tür geschafft? 👇\n\n#schule #pov #horror #animation #hättestdusgemerkt #fürdich"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2026-12-31T18:00:00+01:00",
-   "datei": "153-ochs-am-berg.mp4",
-   "titel": "Wer sich bewegt, wenn sie sich umdreht, bleibt für immer 😨 Ochs am Berg beim Nachsitzen #shorts #pov",
-   "text": "Nachsitzen bei der Vertretung. Ihre Regel: Wer sich bewegt, wenn sie sich umdreht, bleibt für immer hier. Die Tür ist offen – also rennen wir, wenn sie an die Tafel schreibt. Eins … zwei … drei! 😨\n\nHättest du es zur Tür geschafft? Schreib's in die Kommentare 👇 Teil 2: Was ist hinter der Tür?\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#schule #pov #horror #animation #hättestdusgemerkt #shorts"
-  },
-  {
-   "kanal": "tiktok",
-   "dueAt": "2026-12-31T21:00:00+01:00",
-   "datei": "154-hausmeister.mp4",
-   "text": "Mutprobe: eine Nacht in der Schule 😨 Der Hausmeister findet uns – und hat Angst. Vor wem? Hättest du sie gemerkt? 👇\n\n#schule #pov #horror #animation #hättestdusgemerkt #fürdich"
-  },
-  {
-   "kanal": "youtube",
-   "dueAt": "2027-01-01T18:00:00+01:00",
-   "datei": "154-hausmeister.mp4",
-   "titel": "Der Hausmeister findet uns – und hat Angst 😨 Versteckt in der Schule #shorts #pov",
-   "text": "Mutprobe: Wir verstecken uns nach Schulschluss im Klassenzimmer. Dann kommt der Hausmeister mit seiner Taschenlampe … und findet Sams Rucksack. Aber er schimpft nicht. Er hat Angst. „Ihr müsst hier raus. Bevor sie aufwacht.“ 😨\n\nHättest du sie gemerkt? Schreib's in die Kommentare 👇\n\nUnd lass ein Like und ein Abo da – das würde mir echt helfen!\n\n#schule #pov #horror #animation #hättestdusgemerkt #shorts"
   }
  ]
 }
